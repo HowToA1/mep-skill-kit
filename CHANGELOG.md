@@ -4,6 +4,10 @@
 
 All changes to the kit are recorded here. Format: version · date · what changed · why.
 
+## Unreleased · 2026-12-30 · Rules file for Claude
+**Added**
+- `CLAUDE.md`: a short file with the build check, the generated folders not to edit by hand, and the changelog rule, so a new Claude session starts with the project's rules. No skill content changed.
+
 ## v1.0.0 · 2026-11-17 · First release for the 64th iMEP Porto (19–26 Nov 2026)
 **Added: 12 skills, topic-agnostic, for the Delegation of Bulgaria**
 - `mep-topic-briefing`: study pack for any committee topic (crash, standard and deep modes).
